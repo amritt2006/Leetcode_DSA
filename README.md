@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/amritt2006/Leetcode_DSA/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/amritt2006/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/amritt2006/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/amritt2006/Leetcode_DSA/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2540-minimum-common-value](https://github.com/amritt2006/Leetcode_DSA/tree/master/2540-minimum-common-value) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/amritt2006/Leetcode_DSA/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 ## String
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/amritt2006/Leetcode_DSA/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/amritt2006/Leetcode_DSA/tree/master/0392-is-subsequence) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/amritt2006/Leetcode_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/amritt2006/Leetcode_DSA/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/amritt2006/Leetcode_DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2390-removing-stars-from-a-string](https://github.com/amritt2006/Leetcode_DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/amritt2006/Leetcode_DSA/tree/master/2697-lexicographically-smallest-palindrome) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/amritt2006/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/amritt2006/Leetcode_DSA/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/amritt2006/Leetcode_DSA/tree/master/0392-is-subsequence) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/amritt2006/Leetcode_DSA/tree/master/1525-number-of-good-ways-to-split-a-string) |
 ## Linked List
 |  |
 | ------- |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/amritt2006/Leetcode_DSA/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/amritt2006/Leetcode_DSA/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Divide and Conquer
 |  |
@@ -219,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/amritt2006/Leetcode_DSA/tree/master/0229-majority-element-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/amritt2006/Leetcode_DSA/tree/master/1525-number-of-good-ways-to-split-a-string) |
 <!---LeetCode Topics End-->
